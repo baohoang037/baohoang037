@@ -97,7 +97,7 @@ I am an Integrated Circuit (IC) Design student at **FPT University**, building a
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=baohoang037&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="185" alt="Hoang Ngoc Gia Bao's GitHub Stats" />
   &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baohoang037&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="185" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baohoang037&layout=compact&langs_count=8&hide=jupyter%20notebook&theme=tokyonight&hide_border=true" height="185" alt="Most Used Languages" /> />
 </div>
 
 <br/>
