@@ -4,10 +4,12 @@
 
   <br/><br/>
 
-  <!-- NÚT LIÊN KẾT TRỰC TIẾP TỚI PORTFOLIO WEBSITE -->
+  <!-- NÚT LIÊN KẾT PORTFOLIO + BỘ ĐẾM LƯỢT XEM PROFILE -->
   <a href="https://portfolio-giabao.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Visit_Interactive_Portfolio-portfolio--giabao.vercel.app-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
   </a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=baohoang037&label=Profile%20Views&color=2563eb&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br/>
@@ -78,4 +80,28 @@ I am an Integrated Circuit (IC) Design student at **FPT University**, building a
   <a href="https://www.youtube.com/@hngbao9964" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
+</div>
+
+---
+
+### 🏔️ Contribution landscape
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Landscape" />
+</div>
+
+---
+
+### 📊 GitHub at a glance
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=baohoang037&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="185" alt="Hoang Ngoc Gia Bao's GitHub Stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baohoang037&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="185" alt="Most Used Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=baohoang037&theme=tokyonight&hide_border=true" height="185" alt="GitHub Streak" />
 </div>
