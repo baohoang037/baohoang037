@@ -87,7 +87,7 @@ I am an Integrated Circuit (IC) Design student at **FPT University**, building a
 ### 🏔️ Contribution landscape
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Landscape" />
+  <img src="./assets/contribution-landscape.svg" width="100%" alt="Contribution Landscape" />
 </div>
 
 ---
